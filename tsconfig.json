@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/pba-app-e2e"
+    },
+    {
+      "path": "./apps/pba-app"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@pbse-mobiles/pba-app-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@pbse-mobiles/pba-app"
+    ]
+  }
+}
